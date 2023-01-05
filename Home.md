@@ -20,14 +20,25 @@ RV32B：基本擴展。
 RV32V：向量扩展（SIMD）指令
 RV64G：RISC-V 的 64 位地址版本。
 RV32I 是必備的指令集，其指令與格式如下所式：
+
 ![計算1](https://user-images.githubusercontent.com/113079532/210742026-4eb6ae25-b1a7-4a66-9431-1f7e43dd9f2a.jpg)
+RISC-V 的指令格式共有六種，如下圖所示：
+
+![5](https://user-images.githubusercontent.com/113079532/210814975-1486cbfd-16d0-4a46-ac62-14c3f3d215b5.jpg)
+RV32M 的乘除法指令格式如下，由於兩個 32 位元整數相乘可能會變成 64 位元整數，因此會有超過 32 位元的高半部，所以有號數的乘法也分為 MUL, MULH 這兩種，其中 MULH 的結果為高半部，放入 rd 暫存器中。
+![6](https://user-images.githubusercontent.com/113079532/210816603-be1f5d82-4033-4656-a8c1-7d4521cbd9ab.jpg)
+另外、無號數的乘除法指令，最後會以 U 結尾，其中的 REM 代表取餘數 (Remainder)。
 
 4. 暫存器集
 RISC-V 有 32 個整數暫存器（在嵌入式版本則是 16 個）。當浮點延伸集被實作的時候，還有 32 個浮點暫存器。除了「記憶體存取指令」之外，一般指令「只能」定址暫存器而無法存取記憶體。
+
 ![2](https://user-images.githubusercontent.com/113079532/210742113-eb073fd8-71fa-43b3-a74b-526f2094419a.jpg)
 
 除了這些基本暫存器之外，RISC-V 還定義一群控制暫存器 CSR (Control Status Registers)，以下是已經固定下來的 CSR 暫存器。
 
-5. 記憶體存取
+5. 壓縮指令集
+讓 RISC-V 處理器具有商業競爭力，所以指令集支援了壓縮模式 RV32C，其中很多指令都可以被壓縮表達為 16 位元模式，只要最低的兩個位元 aa 不是 11，那麼就是壓縮的 16 位元指令。
+![7](https://user-images.githubusercontent.com/113079532/210817431-6d723cfc-1807-4e77-9c33-7e08b631138a.jpg)
+
 
 
