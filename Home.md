@@ -39,6 +39,24 @@ RISC-V 有 32 個整數暫存器（在嵌入式版本則是 16 個）。當浮�
 5. 壓縮指令集
 讓 RISC-V 處理器具有商業競爭力，所以指令集支援了壓縮模式 RV32C，其中很多指令都可以被壓縮表達為 16 位元模式，只要最低的兩個位元 aa 不是 11，那麼就是壓縮的 16 位元指令。
 ![7](https://user-images.githubusercontent.com/113079532/210817431-6d723cfc-1807-4e77-9c33-7e08b631138a.jpg)
+6.浮點指令集
+浮點指令分為單精度 float (32 位元浮點數) 與雙精度 double (64 位元浮點數) 指令。
+以下是單精度浮點指令 RV32F 的格式表。 
+![image](https://user-images.githubusercontent.com/113079532/210944221-09648000-6ba1-42e2-980d-baff648354b9.png)
+雙精度 RV32D 的格式類似，如下表所示。
+![image](https://user-images.githubusercontent.com/113079532/210944254-f8d8f20a-44ff-47ac-8fbc-a7f03cad3be6.png)
+7.原子指令集 
+作業系統為了讓 thread 或 process 能共享變數卻不會產生《競爭情況》，必須創造出同步鎖定 (lock) 之類的運算，此時需要 RV32A《原子指令集》的支援，其指令格式如下。
+![image](https://user-images.githubusercontent.com/113079532/210944345-28435001-c9eb-4233-a781-6a6d9faf5496.png)
+8. 64 位元指令集
+![image](https://user-images.githubusercontent.com/113079532/210944453-05d7febd-5fc3-4bd4-ae4c-e0d357949d9a.png)
+9.假指令
+由於 RISC-V 的指令集相當精簡，因此其他處理器上具備的指令，在 RISC-V 不見得有對應的指令。
+不過我們可以透過某些技巧，創造出對應的《假指令》，讓 RISC-V 的組合語言裡也能寫出這些指令。
+![image](https://user-images.githubusercontent.com/113079532/210944521-0e393098-acf4-4cce-a2af-71f4994104bb.png)
+![image](https://user-images.githubusercontent.com/113079532/210944539-b610e2ea-52fd-44e8-bf22-6abdb3e8ba2e.png)
+![image](https://user-images.githubusercontent.com/113079532/210944557-eb5b2310-d05c-4d78-9f73-7d3f9029eaf6.png)
+
 
 
 
