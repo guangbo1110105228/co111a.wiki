@@ -65,6 +65,6 @@ RISC-V 有 32 個整數暫存器（在嵌入式版本則是 16 個）。當浮�
 
 
 參考網址:
-https://github.com/riscv2os/riscv2os/wiki/riscvOverview
-https://weikaiwei.com/riscv/riscv-1/
-https://zh.wikipedia.org/wiki/RISC-V
+* https://github.com/riscv2os/riscv2os/wiki/riscvOverview
+* https://weikaiwei.com/riscv/riscv-1/
+* https://zh.wikipedia.org/wiki/RISC-V
