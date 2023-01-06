@@ -64,3 +64,7 @@ RISC-V 有 32 個整數暫存器（在嵌入式版本則是 16 個）。當浮�
 3. 這是 RISC-V 與 Arm 的最大差別，它預留了客製指令的擴充空間（custom instructions），可以根據不同需求做出相對應設計。這點在 x86 和 Arm 處理器中幾乎做不到，如果需要加強某些特定的功能，價格也會隨之上升。
 
 
+參考網址:
+https://github.com/riscv2os/riscv2os/wiki/riscvOverview
+https://weikaiwei.com/riscv/riscv-1/
+https://zh.wikipedia.org/wiki/RISC-V
